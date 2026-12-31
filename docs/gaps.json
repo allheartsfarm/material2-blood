@@ -1,0 +1,33 @@
+{
+ "processes": 6482,
+ "written": 0,
+ "notWritten": 6482,
+ "gapEntries": 6482,
+ "byKind": {
+  "signature": {
+   "count": 6482,
+   "examples": [
+    {
+     "process": "StepLabel_StepLabel_commonjs",
+     "what": "generic or unread signature"
+    },
+    {
+     "process": "StepLabel_index_commonjs",
+     "what": "generic or unread signature"
+    },
+    {
+     "process": "StepLabel_stepLabelClasses_commonjs",
+     "what": "generic or unread signature"
+    },
+    {
+     "process": "Stepper_Stepper_commonjs",
+     "what": "generic or unread signature"
+    },
+    {
+     "process": "Stepper_StepperContext_commonjs",
+     "what": "generic or unread signature"
+    }
+   ]
+  }
+ }
+}
